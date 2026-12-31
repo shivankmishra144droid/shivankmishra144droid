@@ -47,8 +47,7 @@ I also research synthetic 12-lead ECGs with diffusion models in PyTorch, built a
 <img src="https://cdn.simpleicons.org/githubactions/1fb85c" alt="GitHub Actions" title="GitHub Actions" height="36"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/docker/1fb85c" alt="Docker" title="Docker" height="36"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/pytest/1fb85c" alt="pytest" title="pytest" height="36"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/render/1fb85c" alt="Render" title="Render" height="36"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vercel/1fb85c" alt="Vercel" title="Vercel" height="36"/></p><p><sub>Docker Compose, Ruff, uv</sub></p></td>
+<img src="https://cdn.simpleicons.org/render/1fb85c" alt="Render" title="Render" height="36"/></p><p><sub>Vercel, Docker Compose, Ruff, uv</sub></p></td>
 </tr>
 </table>
 
