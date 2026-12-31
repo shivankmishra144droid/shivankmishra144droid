@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#1f2540&color_dots=#fdeeee,#f8c9cd,#ee9aa2,#dc6672,#b93a4a
-            dist/snake-dark.svg?color_snake=#fdeeee&color_dots=#1c2028,#5a2c36,#8e3f4c,#c75d6b,#f39aa3
+            dist/snake.svg?color_snake=#000000&color_dots=#e8f5ec,#a5e8bd,#4fd07f,#1fb85c,#0f7a3b
+            dist/snake-dark.svg?color_snake=#c9ffdc&color_dots=#101a14,#0b3d20,#138a45,#1bb458,#22e06b
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
