@@ -1,30 +1,47 @@
-# Hi, I'm Shivank
+<img src="assets/header.svg" width="100%" alt="Shivank Mishra. Maths and Computing at BITS Pilani, Goa. A noisy line settles into a clean heartbeat on ECG paper.">
 
-I study Mathematics and Computing at BITS Pilani, Goa. I build machine learning systems and check whether they really work, including when the answer is no.
+The line above starts as noise and settles into a heartbeat. That is what my research is about: teaching diffusion models in PyTorch to generate realistic 12-lead ECGs for rare heart rhythms.
 
-**Right now**
-- Researching synthetic 12-lead ECG generation with latent diffusion models in PyTorch
-- Learning open source by fixing bugs in [CVXPY](https://github.com/cvxpy/cvxpy), a Python library for convex optimisation
+I've also built a helpdesk search tool as an intern at Government e-Marketplace, and I run the Filmmaking Club on campus. Find me on [LinkedIn](https://linkedin.com/in/shivankmishra144).
 
 ## Projects
 
-**[haqdaar](https://github.com/shivankmishra144droid/haqdaar)**: a privacy layer for AI agents. The model only sees placeholders like `[UPI_1]`, and plain code decides which tool may use the real value.
+| | |
+|:--|:--|
+| [**haqdaar**](https://github.com/shivankmishra144droid/haqdaar) | A privacy layer for AI agents. The model finishes a refund without ever seeing the customer's phone number or UPI ID. |
+| [**amex-risk-project**](https://github.com/shivankmishra144droid/amex-risk-project) | Credit default risk on 5.5M card statements. A 17-feature scorecard gets a Gini of 0.900, and LightGBM with 1,085 features gets 0.924. |
+| [**logsentinel**](https://github.com/shivankmishra144droid/logsentinel) | Finds abnormal sessions in 11M lines of server logs, then asks a local LLM why. A simple rule beat the LLM, and the README shows it. |
+| [**redline**](https://github.com/shivankmishra144droid/redline) | Shows a professor which student projects are stuck and when they'll finish. [Try the demo](https://sprint-tracker-7s8v.onrender.com). |
+| [**isbro-in-ah8**](https://github.com/shivankmishra144droid/isbro-in-ah8) | A pixel-art map with one job: is our friend at his hostel? Cats included. |
 
-**[amex-risk-project](https://github.com/shivankmishra144droid/amex-risk-project)**: credit default risk on 5.5M card statements. A 17-feature scorecard reaches a Gini of 0.900, against 0.924 for LightGBM with 1,085 features.
+## What I work with
 
-**[logsentinel](https://github.com/shivankmishra144droid/logsentinel)**: finds abnormal sessions in 11M lines of HDFS logs, then has a local LLM investigate them. A simple rule beat the LLM at finding root causes, and the README shows by how much.
+<table>
+<tr>
+<td valign="top" width="25%"><h4 align="center">Languages</h4><p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" height="40"/>
+</p><p align="center"><sub>and SQL</sub></p></td>
+<td valign="top" width="25%"><h4 align="center">Machine learning</h4><p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="Keras" title="Keras" height="40"/>
+</p><p align="center"><sub>LightGBM, XGBoost, FAISS</sub></p></td>
+<td valign="top" width="25%"><h4 align="center">Data</h4><p align="center">
+<img src="https://cdn.simpleicons.org/pandas/8b6fd6" alt="Pandas" title="Pandas" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" height="40"/>
+</p><p align="center"><sub>Matplotlib, Excel, Power BI</sub></p></td>
+<td valign="top" width="25%"><h4 align="center">Web and tools</h4><p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/flask/3babc3" alt="Flask" title="Flask" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/nextdotjs/8b949e" alt="Next.js" title="Next.js" height="40"/>
+</p><p align="center"><sub>Git, GitHub Actions</sub></p></td>
+</tr>
+</table>
 
-**[redline](https://github.com/shivankmishra144droid/redline)**: shows a professor which student projects are stuck, with a finish-date forecast from 10,000 simulations. [Live demo](https://sprint-tracker-7s8v.onrender.com) (takes about a minute to wake up).
+## A snake that lives on my commits
 
-**[isbro-in-ah8](https://github.com/shivankmishra144droid/isbro-in-ah8)**: a pixel-art map that answers one question: is our friend at his hostel? Built with his consent, a ghost mode and campus cats.
-
-## Open source
-
-- CVXPY [#3863](https://github.com/cvxpy/cvxpy/pull/3863): stop `scalarize.max` and `log_sum_exp` from minimising `Maximize` objectives (under review)
-- CVXPY [#3869](https://github.com/cvxpy/cvxpy/pull/3869): add missing parentheses when printing indexed and transposed expressions (under review)
-
-## Tools I use
-
-Python, C++, SQL, PyTorch, LightGBM, Pandas, FAISS, FastAPI, Flask, Next.js, GitHub Actions
-
-Find me on [LinkedIn](https://linkedin.com/in/shivankmishra144).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivankmishra144droid/shivankmishra144droid/output/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shivankmishra144droid/shivankmishra144droid/output/snake.svg">
+</picture>
