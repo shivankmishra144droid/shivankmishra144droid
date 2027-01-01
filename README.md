@@ -9,7 +9,6 @@ I also research synthetic 12-lead ECGs with diffusion models in PyTorch, built a
 <table>
 <tr><td nowrap><a href="https://github.com/shivankmishra144droid/haqdaar"><b>haqdaar</b></a></td><td>The project in the banner. An AI agent can finish a refund without the model ever seeing the customer's phone number or UPI ID.</td></tr>
 <tr><td nowrap><a href="https://github.com/shivankmishra144droid/amex-risk-project"><b>amex-risk-project</b></a></td><td>Credit default risk on 5.5M card statements. A 17-feature scorecard gets a Gini of 0.900, and LightGBM with 1,085 features gets 0.924.</td></tr>
-<tr><td nowrap><a href="https://github.com/shivankmishra144droid/logsentinel"><b>logsentinel</b></a></td><td>Finds abnormal sessions in 11M lines of server logs, then asks a local LLM why. A simple rule beat the LLM, and the README shows it.</td></tr>
 <tr><td nowrap><a href="https://github.com/shivankmishra144droid/redline"><b>redline</b></a></td><td>Shows a professor which student projects are stuck and when they'll finish. <a href="https://sprint-tracker-7s8v.onrender.com">Try the demo</a>.</td></tr>
 <tr><td nowrap><a href="https://github.com/shivankmishra144droid/isbro-in-ah8"><b>isbro-in-ah8</b></a></td><td>A pixel-art map with one job: is our friend at his hostel? Cats included.</td></tr>
 </table>
